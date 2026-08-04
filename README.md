@@ -1,61 +1,89 @@
-# 👋 Hi, I'm Imane
+# Hi, I'm Imane Chikh
 
-🎓 **Final-year Software Engineering & AI Engineering Student**
-💻 Passionate about building scalable software, cloud technologies, DevOps, and Artificial Intelligence.
+### Software Engineering & AI Engineering Student
 
-## 🚀 About Me
+I'm a final-year Software Engineering & AI Engineering student passionate about designing scalable software, cloud-native applications, DevOps practices, and AI-powered systems.
 
-I'm a software engineering student who enjoys turning ideas into real-world applications. I love learning new technologies, solving challenging problems, and continuously improving my engineering skills.
+I enjoy transforming ideas into production-ready applications while continuously learning modern software engineering practices.
 
-Currently, I'm focusing on:
+---
 
-* ☕ Java & Spring Boot
-* ☁️ Cloud Computing (AWS)
-* 🐳 Docker & Kubernetes
-* ⚙️ DevOps & CI/CD
-* 🤖 Artificial Intelligence & LLM Applications
-* 📊 MLOps
-* 🌐 Full-Stack Development
+## About Me
 
-## 🌱 Currently Learning
+* Software Engineering & AI Engineering student
+* Interested in Backend Engineering, DevOps, Cloud Computing and Artificial Intelligence
+* Building projects with modern software architectures
+* Preparing for Software Engineering internships and End-of-Study (PFE) opportunities
+* Always learning new technologies and improving problem-solving skills
 
-* Advanced Java & System Design
-* Kubernetes in Production
-* Terraform & Infrastructure as Code
+---
+
+## Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts,php,html,css,sql" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,react,nodejs,laravel,nextjs" />
+</p>
+
+### Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,git,github,linux,bash" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,idea,postman,figma" />
+</p>
+
+---
+
+## Current Focus
+
+* Java & Spring Boot
+* Cloud Engineering
+* Kubernetes & Docker
+* Infrastructure as Code
+* AI Applications & LLMs
+* MLOps
 * Distributed Systems
 * Software Architecture
 * Technical Interview Preparation
-* Competitive Programming
 
-## 💼 Projects
+---
 
-I enjoy working on projects involving:
 
-* Microservices Architecture
-* AI-powered Applications
-* Blockchain & Web3
-* DevOps Automation
-* Cloud-native Applications
-* Intelligent Software Systems
+## GitHub Analytics
 
-## 🎯 Career Goals
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" />
+</p>
 
-I'm looking for internship and end-of-study (PFE) opportunities where I can contribute to impactful software projects while continuing to grow as a software engineer.
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true" />
+</p>
 
-My goal is to become an engineer capable of designing reliable, scalable, and intelligent systems.
 
-## 📚 Beyond Coding
+---
 
-When I'm not coding, you'll probably find me:
+## Connect
 
-* 📖 Learning new technologies
-* 🧩 Solving programming challenges
-* 📚 Reading software engineering resources
-* ✍️ Building personal projects
-* 🌍 Exploring the latest trends in AI and DevOps
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating on exciting projects, learning from other developers, and connecting with the tech community.
-
-> *"Always learning. Always building. Always improving."* 🚀
+<p>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> •
+<a href="mailto:YOUR_EMAIL">Email</a>
+</p>

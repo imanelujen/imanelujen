@@ -84,6 +84,6 @@ I enjoy transforming ideas into production-ready applications while continuously
 ## Connect
 
 <p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> •
-<a href="mailto:YOUR_EMAIL">Email</a>
+<a href="https://www.linkedin.com/in/chikh-imane-7139b4306/">LinkedIn</a> •
+<a href="mailto:ichikh03@gmail.com">Email</a>
 </p>
